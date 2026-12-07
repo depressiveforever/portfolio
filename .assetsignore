@@ -1,0 +1,10 @@
+.git
+.gitignore
+README.md
+LICENSE
+wrangler.jsonc
+.assetsignore
+node_modules
+deploy
+demo
+.cover-shot.jpg

@@ -2,11 +2,11 @@
 
 Full-Stack Developer & Web Designer & Game Modding & Cybersecurity & System Administration
 
-**Live site:** [depressiveforever.github.io/portfolio](https://depressiveforever.github.io/portfolio/)
+**Live site:** [portfolio.convulsivever.workers.dev](https://portfolio.convulsivever.workers.dev/)
 
 ## About
 
-Personal portfolio and resume site, built as a static single-page-per-language site (English / Russian) with no build step or dependencies — plain HTML, CSS and JS, deployed via GitHub Pages.
+Personal portfolio and resume site, built as a static single-page-per-language site (English / Russian) with no build step or dependencies — plain HTML, CSS and JS, deployed on Cloudflare Workers (static assets), configured via `wrangler.jsonc`.
 
 ## Stack
 
@@ -44,13 +44,28 @@ Personal portfolio and resume site, built as a static single-page-per-language s
 | `en.html` | English version of the site |
 | `ru.html` | Russian version of the site |
 | `404.html` | Custom 404 page |
+| `portfolio.html` / `portfolio-ru.html` | Case studies pages (EN / RU) |
+| `assets/` | OG preview image and case covers |
+| `deploy/` | Publication copy for manual upload |
+| `.assetsignore` | Files excluded from Cloudflare Workers static assets publishing |
+| `wrangler.jsonc` | Cloudflare Workers configuration |
 | `LICENSE` | Repository license |
+
+## Deploy
+
+Publish the site to Cloudflare Workers static assets from the repository root:
+
+```bash
+npx wrangler deploy
+```
+
+`.assetsignore` keeps service files (config, docs, internal folders) out of the published bundle.
 
 ## Sections
 
 - **About** — background and approach
 - **Stack** — languages and tools
-- **Work** — SONAR (Rust + Tauri lead parser), Mailer (C++ + Electron mail platform), Discord bots & automation, API integrations, database design, security & ops
+- **Work** — Sonar Parser (Rust + Tauri lead parser), Sendora Software (C++ + Electron mail platform), FANMOTORS (live dealership site, fan-motors.ru), Discord bots & automation, API integrations, database design, security & ops
 - **Contact** — GitHub, X, Instagram, Discord, Telegram
 
 ## License
