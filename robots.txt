@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /404.html
+Disallow: /docs/
+Disallow: /github/
+Disallow: /deploy/
+Disallow: /tools/
+Disallow: /review-screenshots/
+
+Sitemap: https://portfolio.convulsivever.workers.dev/sitemap.xml

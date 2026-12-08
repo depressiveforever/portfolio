@@ -7,4 +7,14 @@ wrangler.jsonc
 node_modules
 deploy
 demo
+docs
+github
+review-screenshots
+tools
 .cover-shot.jpg
+.github
+__pycache__
+*.pyc
+*.log
+.DS_Store
+Thumbs.db
