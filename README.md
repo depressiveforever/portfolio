@@ -122,12 +122,12 @@ Alternatively publish straight from the repository root with `npx wrangler deplo
 
 - **About** — approach and positioning
 - **Stack** — grouped capability map: languages, web, backend, desktop, mobile, games, graphics, data, AI, infrastructure, systems, security
-- **Work** — Sonar Parser (Rust + Tauri 2 lead parser — private commercial, closed source), Sendora Software (mail-infrastructure platform moving to Rust/Tauri — private commercial, closed source), FANMOTORS (live dealership site, fan-motors.ru), Discord bots & automation, API integrations, database design, security & ops
+- **Work** — Sonar Parser (Rust + Tauri 2 lead parser — private commercial, closed source), Sendora Software (mail-infrastructure platform moving to Rust/Tauri — private commercial, closed source), FANMOTORS (live dealership site, fan-motors.ru), Action Cam+ (Garry's Mod addon, Steam Workshop), Discord bots & automation, API integrations, database design, security & ops
 - **Contact** — GitHub, Reddit, X, Instagram, Discord, Telegram
 
 ## Topics
 
-`portfolio` `static-site` `vanilla-js` `html-css` `personal-website` `software-engineering` `rust` `tauri` `cloudflare-workers` `bilingual` `en-ru` `web-development` `desktop-apps` `automation`
+`portfolio` `static-site` `vanilla-js` `html-css` `personal-website` `software-engineering` `rust` `tauri` `cloudflare-workers` `bilingual` `en-ru` `web-development` `desktop-apps` `automation` `game-modding` `garrys-mod`
 
 ## License
 
