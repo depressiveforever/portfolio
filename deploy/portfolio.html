@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#07070b">
 <meta name="color-scheme" content="dark">
-<meta name="description" content="Case studies by convulsivever: FANMOTORS dealership site (fan-motors.ru), Sonar Parser lead parser, Sendora Software mail platform, bots, databases and security.">
+<meta name="description" content="Independent software developer building custom digital products, applications and technical solutions across platforms — web, desktop, mobile, games, backend, graphics, automation and infrastructure.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Portfolio — convulsivever">
-<meta property="og:description" content="Case studies by convulsivever: FANMOTORS dealership site (fan-motors.ru), Sonar Parser lead parser, Sendora Software mail platform, bots, databases and security.">
+<meta property="og:title" content="convulsivever — Case Studies">
+<meta property="og:description" content="Independent software developer building custom digital products, applications and technical solutions across platforms — web, desktop, mobile, games, backend, graphics, automation and infrastructure.">
 <meta name="twitter:card" content="summary_large_image">
-<title>Portfolio — convulsivever</title>
+<title>convulsivever — Case Studies</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%2307070b%22/><text x=%2250%22 y=%2268%22 font-size=%2258%22 font-family=%22Arial,sans-serif%22 font-weight=%22900%22 fill=%22%239b7cff%22 text-anchor=%22middle%22>/</text></svg>">
 <style>
 :root{--bg:#07070b;--card:#101017;--line:#292933;--text:#f5f5f7;--muted:#9b9ba9;--a:#9b7cff;--pink:#ff55b8}
@@ -256,28 +256,53 @@ footer{border-top:1px solid var(--line);padding:38px 0 calc(56px + env(safe-area
 <section class="hero"><div class="wrap">
   <div class="kicker">Selected cases · 2026</div>
   <h1>CASE<br><span class="grad">STUDIES.</span><span class="cursor">&nbsp;</span></h1>
-  <p class="lead">One live case: FANMOTORS — a motorcycle dealership site in production. Open it, click around, resize it, check it on a phone. The stack and the rest of my work live on the main portfolio page.</p>
+  <p class="lead">Three shipped builds — a Rust desktop parser, a mail-infrastructure platform in production, and a commercial dealership site live on the web. The rest of the stack and capabilities live on the main page.</p>
   <div class="buttons"><a class="btn primary" href="#cases">View the case →</a><a class="btn" href="#contact">Get in touch</a></div>
 </div></section>
 
 <section id="cases"><div class="wrap">
   <div class="eyebrow">01 — Cases</div><h2>Cases.</h2>
   <div class="grid two">
-    
       <article class="card project case-featured reveal" id="fanmotors">
         <a class="case-cover" href="https://fan-motors.ru/" target="_blank" rel="noopener">
           <img src="assets/cases/fanmotors/cover.jpg" alt="FANMOTORS website — home page" loading="lazy">
         </a>
         <div>
           <div class="number">01 / WEB · DESIGN · 2026</div>
-          <h3>FANMOTORS — dealership website</h3>
-          <p>A live dealership site in production: seven categories and 160 models, prices and photos pulled from a Telegram channel, a rider-fit bike picker, a lead form that posts to a Telegram bot, and a privacy policy. Static HTML/CSS/JS with no build step, responsive at 390/768/1440, HTTPS with Let's Encrypt, HSTS and CSP.</p>
-          <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Responsive</span><span class="tag">Art direction</span><span class="tag">Telegram</span></div>
+          <h3>FANMOTORS — motorcycle dealership website</h3>
+          <p>Commercial motorcycle dealership site in production: seven categories and 160 models, prices and photos synced from a Telegram channel, a rider-fit picker, a lead form that posts to a Telegram bot. Static HTML/CSS/JS, no build step, responsive from 360 px.</p>
+          <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Responsive Design</span><span class="tag">Custom Web Development</span></div>
           <div class="case-actions">
             <a class="btn primary" href="https://fan-motors.ru/" target="_blank" rel="noopener">Open live site ↗</a>
             <a class="btn" href="https://fan-motors.ru/#/catalog" target="_blank" rel="noopener">Catalog ↗</a>
           </div>
-          <div class="case-stats">7 categories · 160 models · HTTPS/SSL · 0 console errors</div>
+          <div class="case-stats">7 categories · 160 models · HTTPS/SSL</div>
+        </div>
+      </article>
+      <article class="card project case-featured reveal" id="sonar">
+        <span class="case-cover">
+          <img src="assets/cases/sonar/scanner.webp" alt="Sonar Parser — scanner view" loading="lazy">
+        </span>
+        <div>
+          <div class="number">02 / DESKTOP · RUST</div>
+          <h3>Sonar Parser</h3>
+          <p>Lead parser for desktop: Rust, Tauri 2, React. Async collection from 2GIS, Yandex and OpenStreetMap through official APIs, deduplication, scoring, local SQLite storage and XLSX export.</p>
+          <div class="tags"><span class="tag">Rust</span><span class="tag">Tauri 2</span><span class="tag">React</span><span class="tag">SQLite</span><span class="tag">XLSX</span></div>
+          <div class="status"><span></span>Private desktop build · no public demo</div>
+          <div class="case-stats">2GIS · Yandex · OpenStreetMap · XLSX export</div>
+        </div>
+      </article>
+      <article class="card project case-featured reveal" id="sendora">
+        <span class="case-cover">
+          <img src="assets/cases/sendora/brand.webp" alt="Sendora Software — brand mark" loading="lazy">
+        </span>
+        <div>
+          <div class="number">03 / DESKTOP · RUST</div>
+          <h3>Sendora Software</h3>
+          <p>Mail-infrastructure management and campaign automation platform, moving to a Rust / Tauri architecture: performance-focused core, modular design, own SMTP and IMAP clients, automated mailbox setup.</p>
+          <div class="tags"><span class="tag">Rust</span><span class="tag">SMTP</span><span class="tag">IMAP</span><span class="tag">Automation</span></div>
+          <div class="status"><span></span>Interface not public</div>
+          <div class="case-stats">Mail infrastructure · SMTP/IMAP clients · Workflow automation</div>
         </div>
       </article>
       </div>
@@ -286,12 +311,12 @@ footer{border-top:1px solid var(--line);padding:38px 0 calc(56px + env(safe-area
 <section id="contact"><div class="wrap">
   <div class="eyebrow">02 — Contact</div><h2>Let's talk.</h2>
   <div class="card rows reveal">
-  <div class="row"><div class="rleft"><span class="mono gh"><img class="ico mono-ico" src="https://cdn.simpleicons.org/github/ffffff" alt="GitHub" loading="lazy" width="18" height="18" onerror="this.style.display='none'"></span><strong>GitHub</strong></div><a href="https://github.com/depressiveforever" target="_blank" rel="noopener">@depressiveforever ↗</a></div>
-  <div class="row"><div class="rleft"><span class="mono rd"><img class="ico mono-ico" src="https://cdn.simpleicons.org/reddit/ffffff" alt="Reddit" loading="lazy" width="18" height="18" onerror="this.style.display='none'"></span><strong>Reddit</strong></div><a href="https://www.reddit.com/user/cxzbipolar/" target="_blank" rel="noopener">u/cxzbipolar ↗</a></div>
-  <div class="row"><div class="rleft"><span class="mono x"><img class="ico mono-ico" src="https://cdn.simpleicons.org/x/ffffff" alt="X (Twitter)" loading="lazy" width="18" height="18" onerror="this.style.display='none'"></span><strong>X (Twitter)</strong></div><a href="https://x.com/convulsivever" target="_blank" rel="noopener">@convulsivever ↗</a></div>
-  <div class="row"><div class="rleft"><span class="mono ig"><img class="ico mono-ico" src="https://cdn.simpleicons.org/instagram/ffffff" alt="Instagram" loading="lazy" width="18" height="18" onerror="this.style.display='none'"></span><strong>Instagram</strong></div><a href="https://www.instagram.com/convulsivever" target="_blank" rel="noopener">@convulsivever ↗</a></div>
-  <div class="row"><div class="rleft"><span class="mono dc"><img class="ico mono-ico" src="https://cdn.simpleicons.org/discord/ffffff" alt="Discord" loading="lazy" width="18" height="18" onerror="this.style.display='none'"></span><strong>Discord</strong></div><span>convulsivever · <a href="https://discord.gg/RpKSfef3jF" target="_blank" rel="noopener">server ↗</a></span></div>
-  <div class="row"><div class="rleft"><span class="mono tg"><img class="ico mono-ico" src="https://cdn.simpleicons.org/telegram/ffffff" alt="Telegram" loading="lazy" width="18" height="18" onerror="this.style.display='none'"></span><strong>Telegram</strong></div><a href="https://t.me/devastatedpersonality" target="_blank" rel="noopener">@devastatedpersonality ↗</a></div>
+  <div class="row"><div class="rleft"><span class="mono gh"><img class="ico mono-ico" src="assets/icons/github-ffffff.svg" alt="GitHub" loading="lazy" width="18" height="18" onerror="this.style.display='none'"></span><strong>GitHub</strong></div><a href="https://github.com/depressiveforever" target="_blank" rel="noopener">@depressiveforever ↗</a></div>
+  <div class="row"><div class="rleft"><span class="mono rd"><img class="ico mono-ico" src="assets/icons/reddit-ffffff.svg" alt="Reddit" loading="lazy" width="18" height="18" onerror="this.style.display='none'"></span><strong>Reddit</strong></div><a href="https://www.reddit.com/user/cxzbipolar/" target="_blank" rel="noopener">u/cxzbipolar ↗</a></div>
+  <div class="row"><div class="rleft"><span class="mono x"><img class="ico mono-ico" src="assets/icons/x-ffffff.svg" alt="X (Twitter)" loading="lazy" width="18" height="18" onerror="this.style.display='none'"></span><strong>X (Twitter)</strong></div><a href="https://x.com/convulsivever" target="_blank" rel="noopener">@convulsivever ↗</a></div>
+  <div class="row"><div class="rleft"><span class="mono ig"><img class="ico mono-ico" src="assets/icons/instagram-ffffff.svg" alt="Instagram" loading="lazy" width="18" height="18" onerror="this.style.display='none'"></span><strong>Instagram</strong></div><a href="https://www.instagram.com/convulsivever" target="_blank" rel="noopener">@convulsivever ↗</a></div>
+  <div class="row"><div class="rleft"><span class="mono dc"><img class="ico mono-ico" src="assets/icons/discord-5865f2.svg" alt="Discord" loading="lazy" width="18" height="18" onerror="this.style.display='none'"></span><strong>Discord</strong></div><span>convulsivever · <a href="https://discord.gg/RpKSfef3jF" target="_blank" rel="noopener">server ↗</a></span></div>
+  <div class="row"><div class="rleft"><span class="mono tg"><img class="ico mono-ico" src="assets/icons/telegram-ffffff.svg" alt="Telegram" loading="lazy" width="18" height="18" onerror="this.style.display='none'"></span><strong>Telegram</strong></div><a href="https://t.me/devastatedpersonality" target="_blank" rel="noopener">@devastatedpersonality ↗</a></div>
   <div class="row"><strong>GitHub contact</strong><span>Profile → Issues / public contact methods</span></div>
 </div>
 </div></section>
