@@ -34,7 +34,7 @@ No framework, no bundler, no runtime dependencies. Brand icons are vendored loca
 ![Kotlin](https://img.shields.io/badge/-Kotlin-101017?style=flat-square&logo=kotlin&logoColor=7f52ff)
 ![Swift](https://img.shields.io/badge/-Swift-101017?style=flat-square&logo=swift&logoColor=f05138)
 ![PHP](https://img.shields.io/badge/-PHP-101017?style=flat-square&logo=php&logoColor=777bb4)
-![Lua](https://img.shields.io/badge/-Lua-101017?style=flat-square&logo=lua&logoColor=2c2d72)
+![Lua](https://img.shields.io/badge/-Lua-101017?style=flat-square&logo=lua&logoColor=9b7cff)
 
 **Web & backend**
 
