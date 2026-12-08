@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env python3
+#!/usr/bin/env python3
 """Sync the publishable static site into deploy/ for manual Cloudflare upload.
 
 Only files that belong on the public site are copied. Internal notes, git data,
@@ -19,7 +19,16 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DEST = ROOT / "deploy"
 
-PAGES = ["index.html", "en.html", "ru.html", "portfolio.html", "portfolio-ru.html", "404.html"]
+PAGES = [
+    "index.html",
+    "en.html",
+    "ru.html",
+    "portfolio.html",
+    "portfolio-ru.html",
+    "donate.html",
+    "donate-ru.html",
+    "404.html",
+]
 ROOT_FILES = ["robots.txt", "sitemap.xml"]
 ASSET_DIRS = ["assets"]
 

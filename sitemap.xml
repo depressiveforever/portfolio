@@ -37,4 +37,22 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://portfolio.convulsivever.workers.dev/portfolio-ru.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://portfolio.convulsivever.workers.dev/portfolio.html"/>
   </url>
+  <url>
+    <loc>https://portfolio.convulsivever.workers.dev/donate.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portfolio.convulsivever.workers.dev/donate.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://portfolio.convulsivever.workers.dev/donate-ru.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portfolio.convulsivever.workers.dev/donate.html"/>
+  </url>
+  <url>
+    <loc>https://portfolio.convulsivever.workers.dev/donate-ru.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://portfolio.convulsivever.workers.dev/donate.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://portfolio.convulsivever.workers.dev/donate-ru.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://portfolio.convulsivever.workers.dev/donate.html"/>
+  </url>
 </urlset>

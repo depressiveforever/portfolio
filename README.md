@@ -4,6 +4,8 @@ Independent software developer — web, desktop, mobile, games, backend, graphic
 
 **Live site:** [portfolio.convulsivever.workers.dev](https://portfolio.convulsivever.workers.dev/)
 
+**Support:** [![Support my work](https://img.shields.io/badge/SUPPORT%20MY%20WORK-9b7cff?style=for-the-badge&logo=tether&logoColor=white)](https://portfolio.convulsivever.workers.dev/donate.html) — donations in USDT (TRON TRC20 / BNB Smart Chain BEP20), fully voluntary.
+
 ## About
 
 Personal portfolio and resume site, built as a static single-page-per-language site (English / Russian) with no build step or dependencies — plain HTML, CSS and JS, deployed on Cloudflare Workers (static assets), configured via `wrangler.jsonc`.
