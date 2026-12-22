@@ -107,7 +107,7 @@ The list is a capability map, not a claim of production experience in every item
 | `portfolio.html` / `portfolio-ru.html` | Case studies pages (EN / RU) |
 | `donate.html` / `donate-ru.html` | Donations pages (EN / RU): USDT TRON TRC20 and BNB Smart Chain BEP20 wallets, inline QR codes, copy-to-clipboard |
 | `404.html` | Custom 404 page (both hosts) |
-| `assets/` | OG preview, vendored brand icons (`assets/icons/`), case covers |
+| `assets/` | OG preview, vendored brand icons (`assets/icons/`), case covers and screenshot galleries (`assets/cases/`) |
 | `github/profile-README.md` | Source of the GitHub profile README (published separately, not part of the site bundle) |
 | `deploy/` | Publication copy for manual upload, rebuilt by `tools/sync-deploy.py` |
 | `tools/sync-deploy.py` | Syncs publishable files into `deploy/` (`--dry-run` supported) |
@@ -132,7 +132,7 @@ npx wrangler deploy                     # Cloudflare Workers (GitHub Pages redep
 
 - **About** — approach and positioning
 - **Stack** — grouped capability map: languages, web, backend, desktop, mobile, games, graphics, data, AI, infrastructure, systems, security
-- **Work** — Sonar Parser (Rust + Tauri 2 lead parser — private commercial, closed source), Sendora Software (mail-infrastructure platform moving to Rust/Tauri — private commercial, closed source), FANMOTORS (live dealership site, fan-motors.ru), Action Cam+ (Garry's Mod addon, Steam Workshop), Discord bots & automation, API integrations, database design, security & ops
+- **Work** — Sonar Parser (Rust + Tauri 2 lead parser — private commercial, closed source), Sendora Software (mail-infrastructure platform moving to Rust/Tauri — private commercial, closed source), FANMOTORS (live dealership site, fan-motors.ru), Emilio Coffee (interactive coffee-house demo, emilio-coffee-demo.convulsivever.workers.dev), Action Cam+ (Garry's Mod addon, Steam Workshop), Discord bots & automation, API integrations, database design, security & ops
 - **Process** — discovery → architecture → development → security review → QA → deployment
 - **Contact** — GitHub, Reddit, X, Instagram, Discord, Telegram
 - **Donate** (`donate.html` / `donate-ru.html`) — voluntary USDT support: two networks (TRON TRC20, BNB Smart Chain BEP20), wallet address, inline QR code and copy button per wallet, plus a network/payment warning
