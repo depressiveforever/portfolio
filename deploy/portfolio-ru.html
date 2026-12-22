@@ -129,6 +129,9 @@ h4{font-size:18px;margin:12px 0 6px}
 .project.wip .inner-grid{display:grid;gap:20px;grid-template-columns:1.3fr .7fr}
 .status{display:inline-flex;align-items:center;gap:7px;margin-top:16px;font-size:12px;font-weight:850;color:#c9bcff}
 .status span{width:7px;height:7px;border-radius:50%;background:#9b7cff;box-shadow:0 0 0 3px rgba(155,124,255,.2);flex-shrink:0;animation:pulse 2.4s ease-in-out infinite}
+.status.live{color:#7ee2a8}
+.status.live span{background:#3ddc84;box-shadow:0 0 0 3px rgba(61,220,132,.2);animation-name:pulse-live}
+@keyframes pulse-live{0%,100%{box-shadow:0 0 0 3px rgba(61,220,132,.24)}50%{box-shadow:0 0 0 7px rgba(61,220,132,0)}}
 .rows{display:grid}
 .row{display:flex;justify-content:space-between;gap:16px;padding:15px 0;border-bottom:1px solid var(--line);font-size:13px;align-items:center}
 .row:last-child{border:0}
@@ -290,18 +293,28 @@ footer{border-top:1px solid var(--line);padding:38px 0 calc(56px + env(safe-area
 
       <article class="card project case-featured reveal" id="fanmotors">
         <a class="case-cover" href="https://fan-motors.ru/" target="_blank" rel="noopener">
-          <img src="assets/cases/fanmotors/cover.jpg" alt="Сайт FANMOTORS — главная" loading="lazy">
+          <img src="assets/cases/fanmotors/cover.webp" alt="Главная страница FANMOTORS — мотогонщик и заголовок о 160 моделях в семи категориях" loading="lazy" width="1200" height="750">
         </a>
         <div>
           <div class="number">01 / ВЕБ · ДИЗАЙН · 2026</div>
-          <h3>FANMOTORS — сайт мотосалона</h3>
-          <p>Живой сайт мотосалона в продакшене: семь категорий и 160 моделей, цены и фото тянутся из Telegram-канала, подбор техники под райдера, заявки из формы уходят в Telegram-бот, есть политика конфиденциальности. Статика на HTML/CSS/JS без сборки, адаптив 390/768/1440, HTTPS с Let's Encrypt, HSTS и CSP.</p>
-          <div class="tags"><span class="tag"><img class="ico tag-ico" src="assets/icons/html5-e34f26.svg" alt="HTML" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>HTML</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/css-1572b6.svg" alt="CSS" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>CSS</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/javascript-f7df1e.svg" alt="JavaScript" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>JavaScript</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-monitor-smartphone.svg" alt="Адаптив" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Адаптив</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-palette.svg" alt="Дизайн" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Дизайн</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/telegram-ffffff.svg" alt="Telegram" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Telegram</span></span></div>
+          <h3>FANMOTORS — коммерческий сайт мотосалона</h3>
+          <p>Коммерческий сайт мотосалона в Томске, работающий в продакшене. Индивидуальный дизайн и витрина на 160 моделей в семи категориях: покупатели ищут технику, открывают подробные карточки с характеристиками и гайдом по видеоосмотру до отправки, а также пользуются подбором под райдера — четыре вопроса о росте, опыте, бюджете и категории превращаются в четыре рекомендации с объяснением. Модельный ряд, цены, описания и фото импортируются из официального Telegram-канала бренда, изображения автоматически конвертируются в WebP. Форма заявки передаёт обращения в Telegram-бот через PHP-эндпоинт. Статичный фронтенд на HTML/CSS/JS, nginx, оптимизированная загрузка и SEO-фундамент.</p>
+          <div class="tags"><span class="tag"><img class="ico tag-ico" src="assets/icons/html5-e34f26.svg" alt="HTML" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>HTML</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/css-1572b6.svg" alt="CSS" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>CSS</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/javascript-f7df1e.svg" alt="JavaScript" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>JavaScript</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-monitor-smartphone.svg" alt="Адаптив" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Адаптив</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-palette.svg" alt="UI/UX" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>UI/UX</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/telegram-ffffff.svg" alt="Telegram Bot API" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Telegram Bot API</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-camera.svg" alt="WebP" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>WebP</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-search.svg" alt="SEO" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>SEO</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-gauge.svg" alt="Производительность" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Производительность</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/php-777bb4.svg" alt="PHP" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>PHP</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/nginx-009639.svg" alt="nginx" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>nginx</span></span></div>
+          <div class="status live"><span></span>Коммерческий проект · В эксплуатации</div>
           <div class="case-actions">
             <a class="btn primary" href="https://fan-motors.ru/" target="_blank" rel="noopener">Открыть сайт ↗</a>
-            <a class="btn" href="https://fan-motors.ru/#/catalog" target="_blank" rel="noopener">Каталог ↗</a>
+            <a class="btn" href="https://fan-motors.ru/catalog/" target="_blank" rel="noopener">Каталог ↗</a>
           </div>
-          <div class="case-stats">7 категорий · 160 моделей · HTTPS/SSL · 0 ошибок в консоли</div>
+          <div class="case-stats">7 категорий · 160 моделей · каталог из Telegram · подбор под райдера · заявки в Telegram-бот</div>
+        </div>
+        <div class="case-gallery">
+          <figure class="case-shot"><img src="assets/cases/fanmotors/desktop-catalog.webp" alt="Каталог FANMOTORS — результаты поиска KEWS, фильтры категорий и карточка красного эндуро" loading="lazy" width="960" height="600"><figcaption>Каталог · поиск и категории</figcaption></figure>
+          <figure class="case-shot"><img src="assets/cases/fanmotors/desktop-model.webp" alt="Карточка модели FANMOTORS — фото квадроцикла QJ MOTOR 1000, характеристики и выбранная точка осмотра «Двигатель»" loading="lazy" width="960" height="600"><figcaption>Карточка модели · контрольные точки</figcaption></figure>
+          <figure class="case-shot"><img src="assets/cases/fanmotors/desktop-picker.webp" alt="Подбор под райдера на FANMOTORS — четыре подобранных эндуро с характеристиками, посадкой и ценами" loading="lazy" width="960" height="600"><figcaption>Подбор под райдера · четыре рекомендации</figcaption></figure>
+          <div class="case-mobile">
+            <figure class="case-shot"><img src="assets/cases/fanmotors/mobile-home.webp" alt="FANMOTORS на мобильном — главный экран с логотипом, фото мотогонщика и призывами к действию" loading="lazy" width="390" height="844"><figcaption>Телефон · главная</figcaption></figure>
+            <figure class="case-shot"><img src="assets/cases/fanmotors/mobile-catalog.webp" alt="FANMOTORS на мобильном — поиск по каталогу KEWS, фильтры категорий, карточка модели и кнопки звонка и Telegram" loading="lazy" width="390" height="844"><figcaption>Телефон · каталог</figcaption></figure>
+          </div>
         </div>
       </article>
       <article class="card project case-featured reveal" id="emilio">
