@@ -24,7 +24,7 @@ Architecture, languages and stack are chosen per project: the site lists the dir
 ![Cloudflare](https://img.shields.io/badge/-Cloudflare%20Workers-101017?style=flat-square&logo=cloudflare&logoColor=f38020)
 ![GitHub%20Pages](https://img.shields.io/badge/-GitHub%20Pages-101017?style=flat-square&logo=github&logoColor=ffffff)
 
-No framework, no bundler, no runtime dependencies. Brand icons are vendored locally in `assets/icons/` (Simple Icons, CC0 1.0), so the pages make no third-party requests.
+No framework, no bundler, no runtime dependencies. Brand icons are vendored locally in `assets/icons/` (Simple Icons, CC0 1.0; Cloudflare D1 and R2 product marks from the official `cloudflare/cloudflare-docs` repository, CC BY 4.0, recoloured to brand orange), so the pages make no third-party requests.
 
 ## Engineering capabilities
 
@@ -111,6 +111,8 @@ The list is a capability map, not a claim of production experience in every item
 | `github/profile-README.md` | Source of the GitHub profile README (published separately, not part of the site bundle) |
 | `deploy/` | Publication copy for manual upload, rebuilt by `tools/sync-deploy.py` |
 | `tools/sync-deploy.py` | Syncs publishable files into `deploy/` (`--dry-run` supported) |
+| `tools/project-order.json` | Single source of truth for project/capability/case order and numbering |
+| `tools/apply-project-order.py` | Applies the manifest to the four listing pages (`--check` verifies without writing) |
 | `robots.txt`, `sitemap.xml` | Indexing hints with hreflang alternates and all published pages |
 | `.assetsignore` | Files excluded from Cloudflare Workers static assets publishing |
 | `wrangler.jsonc` | Cloudflare Workers configuration |
@@ -128,18 +130,30 @@ npx wrangler deploy                     # Cloudflare Workers (GitHub Pages redep
 
 `deploy/` is an optional manual-upload copy for hosting without git; `.assetsignore` keeps service files (config, docs, internal folders) out of the Workers bundle. GitHub Pages serves the repository root.
 
+## Project order
+
+Card priority and the leading `NN / …` numbers live in [`tools/project-order.json`](./tools/project-order.json). The manifest lists each numbered group and which groups appear on each page: `projects` and `capabilities` on `en.html` / `ru.html`, `cases` on `portfolio.html` / `portfolio-ru.html`. Numbers run continuously through the groups in page order, so a new project automatically shifts the capability numbers after it.
+
+After adding, removing, or moving a card, give it `data-order-group` and `data-order-key` attributes, update the manifest, then run from the repository root:
+
+```bash
+python tools/apply-project-order.py          # reorder cards and rewrite only the leading number
+python tools/apply-project-order.py --check  # verify the pages already match the manifest
+```
+
+The script is stdlib-only and deterministic: it preserves card markup, captions, links, and line endings, and refuses to write if any page does not match the manifest. Commit the manifest together with the regenerated pages. Nothing runs in the browser.
 ## Sections
 
 - **About** — approach and positioning
 - **Stack** — grouped capability map: languages, web, backend, desktop, mobile, games, graphics, data, AI, infrastructure, systems, security
-- **Work** — Sonar Parser (Rust + Tauri 2 lead parser — private commercial, closed source), Sendora Software (mail-infrastructure platform moving to Rust/Tauri — private commercial, closed source), FANMOTORS (live dealership site, fan-motors.ru), Emilio Coffee (interactive coffee-house demo, emilio-coffee-demo.convulsivever.workers.dev), Action Cam+ (Garry's Mod addon, Steam Workshop), Discord bots & automation, API integrations, database design, security & ops
+- **Work** — BOARD (own full-stack social platform live at board.convulsivever.workers.dev), Sendora Software (mail-infrastructure platform in production, moving to Rust/Tauri — private commercial, closed source), Sonar Parser (Rust + Tauri 2 lead parser — private commercial, closed source), FANMOTORS (live dealership site, fan-motors.ru), Emilio Coffee (interactive coffee-house demo, emilio-coffee-demo.convulsivever.workers.dev), Action Cam+ (Garry's Mod addon, Steam Workshop), Discord bots & automation, API integrations, database design, security & ops
 - **Process** — discovery → architecture → development → security review → QA → deployment
 - **Contact** — GitHub, Reddit, X, Instagram, Discord, Telegram
 - **Donate** (`donate.html` / `donate-ru.html`) — voluntary USDT support: two networks (TRON TRC20, BNB Smart Chain BEP20), wallet address, inline QR code and copy button per wallet, plus a network/payment warning
 
 ## Assets & QR codes
 
-- `assets/icons/` holds vendored brand icons (Simple Icons, CC0 1.0) as standalone SVG files: Tether, TRON, BNB Chain, plus Lucide interface icons (copy, check, QR code, alert) under ISC. Files are referenced with relative paths and inlined into the pages, so no third-party requests are made.
+- `assets/icons/` holds vendored brand icons (Simple Icons, CC0 1.0) as standalone SVG files: Tether, TRON, BNB Chain, plus Lucide interface icons under ISC. Product marks for Cloudflare D1 and R2 come from `cloudflare/cloudflare-docs` (CC BY 4.0) and keep the Cloudflare orange `#F38020`. Files are referenced with relative paths and inlined into the pages, so no third-party requests are made.
 - Wallet QR codes are generated once, offline, from the published addresses (`qrcode`, error-correction level M, version 3, quiet zone 4) and stored inline as SVG in `donate.html` / `donate-ru.html`. They are not generated in the browser, and decoding them yields exactly the address shown next to each code.
 - Copy buttons use the Clipboard API with a hidden-textarea fallback; the copied payload equals the displayed address.
 

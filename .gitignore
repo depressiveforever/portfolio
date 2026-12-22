@@ -12,6 +12,9 @@ github/
 # local deploy staging (manual Cloudflare upload copies)
 deploy/
 
+# local Wrangler state (account cache must never be committed or published)
+.wrangler/
+
 # tooling
 node_modules/
 .DS_Store

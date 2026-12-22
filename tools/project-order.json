@@ -1,0 +1,37 @@
+{
+  "pages": {
+    "en.html": ["projects", "capabilities"],
+    "ru.html": ["projects", "capabilities"],
+    "portfolio.html": ["cases"],
+    "portfolio-ru.html": ["cases"]
+  },
+  "groups": {
+    "projects": [
+      "board",
+      "sendora",
+      "sonar",
+      "fanmotors",
+      "emilio",
+      "actioncam",
+      "bots",
+      "api",
+      "database"
+    ],
+    "capabilities": [
+      "security",
+      "csharp",
+      "fullstack",
+      "backend",
+      "admin",
+      "devops-qa"
+    ],
+    "cases": [
+      "board",
+      "sendora",
+      "sonar",
+      "fanmotors",
+      "emilio",
+      "actioncam"
+    ]
+  }
+}

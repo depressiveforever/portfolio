@@ -12,6 +12,7 @@ github
 review-screenshots
 tools
 .cover-shot.jpg
+.wrangler
 .github
 __pycache__
 *.pyc

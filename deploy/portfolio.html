@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#07070b">
 <meta name="color-scheme" content="dark">
-<meta name="description" content="Case studies by convulsivever: the FANMOTORS dealership website, the Emilio Coffee interactive demo, Sonar Parser, Sendora Software, Action Cam+ and more.">
+<meta name="description" content="Case studies by convulsivever: BOARD, a full-stack social platform live in production; Sendora Software, Sonar Parser, FANMOTORS, Emilio Coffee and Action Cam+.">
 <title>convulsivever — Case Studies</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%2307070b%22/><text x=%2250%22 y=%2268%22 font-size=%2258%22 font-family=%22Arial,sans-serif%22 font-weight=%22900%22 fill=%22%239b7cff%22 text-anchor=%22middle%22>/</text></svg>">
 <style>
@@ -213,6 +213,8 @@ footer{border-top:1px solid var(--line);padding:38px 0 calc(56px + env(safe-area
 .case-shot figcaption{margin-top:6px;font-size:11px;color:#9b9ba9;letter-spacing:.2px}
 .case-mobile{grid-column:1/-1;display:flex;justify-content:center;align-items:flex-start;gap:16px}
 .case-mobile img{width:auto;height:300px}
+.case-note{grid-column:1/-1;display:flex;align-items:flex-start;gap:7px;margin-top:2px;font-size:11px;line-height:1.55;color:#9292a0;letter-spacing:.1px}
+.case-note::before{content:"";width:6px;height:6px;border-radius:50%;background:#9b7cff;flex:0 0 6px;margin-top:5px}
 @media(max-width:860px){.case-featured{grid-template-columns:1fr;gap:20px}}
 
 /* mobile: visible tabs, compact spacing — same look as desktop */
@@ -254,7 +256,7 @@ footer{border-top:1px solid var(--line);padding:38px 0 calc(56px + env(safe-area
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="cv/dev">
 <meta property="og:title" content="convulsivever — Case Studies">
-<meta property="og:description" content="Case studies by convulsivever: the FANMOTORS dealership website, the Emilio Coffee interactive demo, Sonar Parser, Sendora Software, Action Cam+ and more.">
+<meta property="og:description" content="Case studies by convulsivever: BOARD, a full-stack social platform live in production; Sendora Software, Sonar Parser, FANMOTORS, Emilio Coffee and Action Cam+.">
 <meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://depressiveforever.github.io/portfolio/portfolio.html">
 <meta property="og:image" content="https://depressiveforever.github.io/portfolio/assets/preview-v2.png">
@@ -264,7 +266,7 @@ footer{border-top:1px solid var(--line);padding:38px 0 calc(56px + env(safe-area
 <meta property="og:image:alt" content="cv/dev — Developer Portfolio preview: full-stack development, web design, game modding, cybersecurity and system administration">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="convulsivever — Case Studies">
-<meta name="twitter:description" content="Case studies by convulsivever: the FANMOTORS dealership website, the Emilio Coffee interactive demo, Sonar Parser, Sendora Software, Action Cam+ and more.">
+<meta name="twitter:description" content="Case studies by convulsivever: BOARD, a full-stack social platform live in production; Sendora Software, Sonar Parser, FANMOTORS, Emilio Coffee and Action Cam+.">
 <meta name="twitter:image" content="https://depressiveforever.github.io/portfolio/assets/preview-v2.png">
 <meta name="twitter:image:alt" content="cv/dev — Developer Portfolio preview: full-stack development, web design, game modding, cybersecurity and system administration">
 </head>
@@ -283,19 +285,65 @@ footer{border-top:1px solid var(--line);padding:38px 0 calc(56px + env(safe-area
 <section class="hero"><div class="wrap">
   <div class="kicker">Selected cases · 2026</div>
   <h1>CASE<br><span class="grad">STUDIES.</span><span class="cursor">&nbsp;</span></h1>
-  <p class="lead">Five selected builds — a Rust desktop parser, a mail-infrastructure platform in production, a commercial dealership site live on the web, an interactive Emilio Coffee demo for a specialty coffee house, and a Garry's Mod addon published on the Steam Workshop. The rest of the stack and capabilities live on the main page.</p>
+  <p class="lead">Six selected builds — BOARD, a full-stack social platform live in production; Sendora Software, a mail-infrastructure platform in production; Sonar Parser, a Rust desktop lead parser; FANMOTORS, a commercial dealership website live on the web; an interactive Emilio Coffee demo for a specialty coffee house; and Action Cam+, a Garry's Mod addon published on the Steam Workshop. The rest of the stack and capabilities live on the main page.</p>
   <div class="buttons"><a class="btn primary" href="#cases">View the case →</a><a class="btn" href="#contact">Get in touch</a></div>
 </div></section>
 
 <section id="cases"><div class="wrap">
   <div class="eyebrow">01 — Cases</div><h2>Cases.</h2>
   <div class="grid two">
-      <article class="card project case-featured reveal" id="fanmotors">
+      <article class="card project case-featured reveal" id="board" data-order-group="cases" data-order-key="board">
+        <a class="case-cover" href="https://board.convulsivever.workers.dev/" target="_blank" rel="noopener">
+          <img src="assets/cases/board/cover.webp" alt="BOARD home feed in dark theme — navigation, publication cards and a vibrant poster" loading="lazy" width="1200" height="750">
+        </a>
+        <div>
+          <div class="number">01 / FULLSTACK · WEB APP · 2026</div>
+          <h3>BOARD — social platform for open and anonymous discussions</h3>
+          <p>Social platform for open and anonymous discussions: a responsive HTML, CSS and JavaScript interface and a TypeScript REST API on Cloudflare Workers, backed by D1 for data and R2 for media. Threads, replies and attachments; likes, reactions and bookmarks; customizable profiles with a wall; follows, friends, notifications and direct messages with attachments; platform-wide search and moderation tools. English and Russian interface, light and dark themes; updates are delivered through API polling.</p>
+          <div class="tags"><span class="tag"><img class="ico tag-ico" src="assets/icons/typescript-3178c6.svg" alt="TypeScript" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>TypeScript</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/cloudflareworkers-f38020.svg" alt="Cloudflare Workers" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Cloudflare Workers</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/cloudflare-d1-f38020.svg" alt="Cloudflare D1" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Cloudflare D1</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/cloudflare-r2-f38020.svg" alt="Cloudflare R2" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Cloudflare R2</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/html5-e34f26.svg" alt="HTML" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>HTML</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/css-1572b6.svg" alt="CSS" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>CSS</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/javascript-f7df1e.svg" alt="JavaScript" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>JavaScript</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-plug.svg" alt="REST API" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>REST API</span></span></div>
+          <div class="status live"><span></span>Own product · Live in production</div>
+          <div class="case-actions">
+            <a class="btn primary" href="https://board.convulsivever.workers.dev/" target="_blank" rel="noopener">Open the platform ↗</a>
+          </div>
+          <div class="case-stats">TypeScript REST API&nbsp;· Workers + D1 + R2&nbsp;· RU/EN&nbsp;· light/dark themes</div>
+        </div>
+        <div class="case-gallery">
+          <figure class="case-shot"><img src="assets/cases/board/desktop-thread.webp" alt="BOARD thread in dark theme — the post, reactions and replies in the discussion" loading="lazy" width="960" height="600"><figcaption>Thread · discussion and reactions</figcaption></figure>
+          <figure class="case-shot"><img src="assets/cases/board/desktop-profile.webp" alt="BOARD profile @miraworks — custom aurora cover, avatar, bio, stats and wall posts in dark theme" loading="lazy" width="960" height="600"><figcaption>Profile @miraworks · cover, bio and wall</figcaption></figure>
+          <figure class="case-shot"><img src="assets/cases/board/desktop-messages.webp" alt="BOARD direct messages in dark theme — five conversations, an image attachment and read receipts" loading="lazy" width="960" height="600"><figcaption>Direct messages · attachment and read receipts</figcaption></figure>
+          <div class="case-mobile">
+            <figure class="case-shot"><img src="assets/cases/board/mobile-home.webp" alt="BOARD home feed on mobile in dark theme — navigation, threads, authors and reactions" loading="lazy" width="390" height="844"><figcaption>Mobile · feed and reactions</figcaption></figure>
+            <figure class="case-shot"><img src="assets/cases/board/mobile-profile.webp" alt="BOARD profile @miraworks on mobile — aurora cover, avatar, stats and bio" loading="lazy" width="390" height="844"><figcaption>Mobile profile · cover, bio and stats</figcaption></figure>
+          </div>
+          <div class="case-note">Demo data · screenshots show synthetic posts, profiles and artwork from an isolated demo copy of BOARD.</div>
+        </div>
+      </article>
+      <article class="card project case-featured reveal" id="sendora" style="grid-template-columns:1fr" data-order-group="cases" data-order-key="sendora">
+        <div>
+          <div class="number">02 / DESKTOP · RUST</div>
+          <h3>Sendora Software — mail platform</h3>
+          <p>Mail-infrastructure management and campaign automation platform, moving to a Rust / Tauri architecture: performance-focused core, modular design, own SMTP and IMAP clients, automated mailbox setup.</p>
+          <div class="tags"><span class="tag"><img class="ico tag-ico" src="assets/icons/rust-dea584.svg" alt="Rust" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Rust</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-mail.svg" alt="SMTP" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>SMTP</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-inbox.svg" alt="IMAP" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>IMAP</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/n8n-ea4b71.svg" alt="Automation" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Automation</span></span></div>
+          <div class="status"><span></span>Private Commercial Software · Closed Source</div>
+          <div class="case-stats">Mail infrastructure · SMTP/IMAP clients · Workflow automation</div>
+        </div>
+      </article>
+      <article class="card project case-featured reveal" id="sonar" style="grid-template-columns:1fr" data-order-group="cases" data-order-key="sonar">
+        <div>
+          <div class="number">03 / DESKTOP · RUST</div>
+          <h3>Sonar Parser — Rust lead parser</h3>
+          <p>Lead parser for desktop: Rust, Tauri 2, React. Async collection from 2GIS, Yandex and OpenStreetMap through official APIs, deduplication, scoring, local SQLite storage and XLSX export.</p>
+          <div class="tags"><span class="tag"><img class="ico tag-ico" src="assets/icons/rust-dea584.svg" alt="Rust" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Rust</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/tauri-ffc131.svg" alt="Tauri 2" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Tauri 2</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/react-61dafb.svg" alt="React" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>React</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/sqlite-003b57.svg" alt="SQLite" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>SQLite</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-file-spreadsheet.svg" alt="XLSX" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>XLSX</span></span></div>
+          <div class="status"><span></span>Private Commercial Software · Closed Source</div>
+          <div class="case-stats">2GIS · Yandex · OpenStreetMap · XLSX export</div>
+        </div>
+      </article>
+      <article class="card project case-featured reveal" id="fanmotors" data-order-group="cases" data-order-key="fanmotors">
         <a class="case-cover" href="https://fan-motors.ru/" target="_blank" rel="noopener">
           <img src="assets/cases/fanmotors/cover.webp" alt="FANMOTORS homepage — motocross rider beside the headline about 160 models in seven categories" loading="lazy" width="1200" height="750">
         </a>
         <div>
-          <div class="number">01 / WEB · DESIGN · 2026</div>
+          <div class="number">04 / WEB · DESIGN · 2026</div>
           <h3>FANMOTORS — commercial motorcycle dealership website</h3>
           <p>Commercial motorcycle dealership in Tomsk, live in production. A custom-designed storefront for 160 models across seven categories: customers search the range, open detailed model cards with specs and a pre-shipment video inspection guide, and use the rider-fit picker that turns four answers about height, experience, budget and category into four explained recommendations. The lineup, prices, descriptions and photos are imported from the brand's official Telegram channel, with automatic WebP conversion for images. The lead form delivers requests to a Telegram bot via a PHP endpoint. Static HTML/CSS/JS front end, nginx, optimized loading and SEO groundwork.</p>
           <div class="tags"><span class="tag"><img class="ico tag-ico" src="assets/icons/html5-e34f26.svg" alt="HTML" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>HTML</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/css-1572b6.svg" alt="CSS" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>CSS</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/javascript-f7df1e.svg" alt="JavaScript" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>JavaScript</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-monitor-smartphone.svg" alt="Responsive" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Responsive</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-palette.svg" alt="UI/UX" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>UI/UX</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/telegram-ffffff.svg" alt="Telegram Bot API" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Telegram Bot API</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-camera.svg" alt="WebP" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>WebP</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-search.svg" alt="SEO" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>SEO</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-gauge.svg" alt="Performance" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Performance</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/php-777bb4.svg" alt="PHP" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>PHP</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/nginx-009639.svg" alt="nginx" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>nginx</span></span></div>
@@ -316,12 +364,12 @@ footer{border-top:1px solid var(--line);padding:38px 0 calc(56px + env(safe-area
           </div>
         </div>
       </article>
-      <article class="card project case-featured reveal" id="emilio">
+      <article class="card project case-featured reveal" id="emilio" data-order-group="cases" data-order-key="emilio">
         <a class="case-cover" href="https://emilio-coffee-demo.convulsivever.workers.dev/" target="_blank" rel="noopener">
           <img src="assets/cases/emilio/cover.jpg" alt="Emilio Coffee demo — hero with the brand wordmark, marble wall and cappuccino" loading="lazy" width="1200" height="750">
         </a>
         <div>
-          <div class="number">02 / WEB · UI/UX · 2026</div>
+          <div class="number">05 / WEB · UI/UX · 2026</div>
           <h3>Emilio Coffee — interactive coffee house demo</h3>
           <p>Interactive demo of a specialty coffee house website: a bespoke premium identity in a warm Italian marble palette, fully responsive layouts, an interactive menu with six categories, an animated showcase of signature drinks, a photo gallery with mobile swipe gestures and a live open/closed status driven by the café's schedule. Optimized WebP imagery, self-hosted fonts and lightweight vanilla JavaScript, deployed on Cloudflare Workers.</p>
           <div class="tags"><span class="tag"><img class="ico tag-ico" src="assets/icons/html5-e34f26.svg" alt="HTML" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>HTML</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/css-1572b6.svg" alt="CSS" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>CSS</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/javascript-f7df1e.svg" alt="JavaScript" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>JavaScript</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-monitor-smartphone.svg" alt="Responsive" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Responsive</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-palette.svg" alt="UI/UX" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>UI/UX</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-camera.svg" alt="WebP" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>WebP</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-gauge.svg" alt="Performance" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Performance</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/cloudflareworkers-f38020.svg" alt="Cloudflare Workers" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Cloudflare Workers</span></span></div>
@@ -341,30 +389,9 @@ footer{border-top:1px solid var(--line);padding:38px 0 calc(56px + env(safe-area
           </div>
         </div>
       </article>
-
-      <article class="card project case-featured reveal" id="sonar" style="grid-template-columns:1fr">
+      <article class="card project case-featured reveal" id="actioncam" style="grid-template-columns:1fr" data-order-group="cases" data-order-key="actioncam">
         <div>
-          <div class="number">03 / DESKTOP · RUST</div>
-          <h3>Sonar Parser — Rust lead parser</h3>
-          <p>Lead parser for desktop: Rust, Tauri 2, React. Async collection from 2GIS, Yandex and OpenStreetMap through official APIs, deduplication, scoring, local SQLite storage and XLSX export.</p>
-          <div class="tags"><span class="tag"><img class="ico tag-ico" src="assets/icons/rust-dea584.svg" alt="Rust" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Rust</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/tauri-ffc131.svg" alt="Tauri 2" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Tauri 2</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/react-61dafb.svg" alt="React" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>React</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/sqlite-003b57.svg" alt="SQLite" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>SQLite</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-file-spreadsheet.svg" alt="XLSX" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>XLSX</span></span></div>
-          <div class="status"><span></span>Private Commercial Software · Closed Source</div>
-          <div class="case-stats">2GIS · Yandex · OpenStreetMap · XLSX export</div>
-        </div>
-      </article>
-      <article class="card project case-featured reveal" id="sendora" style="grid-template-columns:1fr">
-        <div>
-          <div class="number">04 / DESKTOP · RUST</div>
-          <h3>Sendora Software — mail platform</h3>
-          <p>Mail-infrastructure management and campaign automation platform, moving to a Rust / Tauri architecture: performance-focused core, modular design, own SMTP and IMAP clients, automated mailbox setup.</p>
-          <div class="tags"><span class="tag"><img class="ico tag-ico" src="assets/icons/rust-dea584.svg" alt="Rust" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Rust</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-mail.svg" alt="SMTP" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>SMTP</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-inbox.svg" alt="IMAP" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>IMAP</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/n8n-ea4b71.svg" alt="Automation" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Automation</span></span></div>
-          <div class="status"><span></span>Private Commercial Software · Closed Source</div>
-          <div class="case-stats">Mail infrastructure · SMTP/IMAP clients · Workflow automation</div>
-        </div>
-      </article>
-      <article class="card project case-featured reveal" id="actioncam" style="grid-template-columns:1fr">
-        <div>
-          <div class="number">05 / GAME MODDING · LUA · STEAM WORKSHOP</div>
+          <div class="number">06 / GAME MODDING · LUA · STEAM WORKSHOP</div>
           <h3>Action Cam+ — realistic head-mounted action camera</h3>
           <p>Garry's Mod addon and a reworked, expanded version of the original Action Cam: a head-mounted action camera for first and third person with six presets, full Physgun and Toolgun support, smooth recoil when shooting, improved camera smoothing, sprint shake and subtle breathing, micro-jolts when taking damage and smooth reactions to wall collisions, a reworked preset UI with reset and delete controls, a fix for freezes when switching presets with many addons installed and a performance pass for stable FPS.</p>
           <div class="tags"><span class="tag"><img class="ico tag-ico" src="assets/icons/lua-9b7cff.svg" alt="Lua" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Lua</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-gamepad-2.svg" alt="Garry's Mod" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Garry's Mod</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/sourceengine-f79a10.svg" alt="Source Engine" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Source Engine</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/steam-ffffff.svg" alt="Steam Workshop" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Steam Workshop</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-blocks.svg" alt="Game Modding" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Game Modding</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-camera.svg" alt="Camera Systems" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Camera Systems</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-sparkles.svg" alt="Gameplay Effects" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Gameplay Effects</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-gauge.svg" alt="Performance Optimization" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Performance Optimization</span></span></div>

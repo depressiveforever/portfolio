@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#07070b">
 <meta name="color-scheme" content="dark">
-<meta name="description" content="Кейсы convulsivever: сайт мотосалона FANMOTORS, интерактивная демоверсия Emilio Coffee, парсер лидов Sonar Parser, почтовая платформа Sendora Software, боты и базы данных.">
+<meta name="description" content="Кейсы convulsivever: BOARD — собственная социальная платформа в эксплуатации, Sendora Software, Sonar Parser, FANMOTORS, Emilio Coffee и Action Cam+.">
 <title>Портфолио — convulsivever</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%2307070b%22/><text x=%2250%22 y=%2268%22 font-size=%2258%22 font-family=%22Arial,sans-serif%22 font-weight=%22900%22 fill=%22%239b7cff%22 text-anchor=%22middle%22>/</text></svg>">
 <style>
@@ -213,6 +213,8 @@ footer{border-top:1px solid var(--line);padding:38px 0 calc(56px + env(safe-area
 .case-shot figcaption{margin-top:6px;font-size:11px;color:#9b9ba9;letter-spacing:.2px}
 .case-mobile{grid-column:1/-1;display:flex;justify-content:center;align-items:flex-start;gap:16px}
 .case-mobile img{width:auto;height:300px}
+.case-note{grid-column:1/-1;display:flex;align-items:flex-start;gap:7px;margin-top:2px;font-size:11px;line-height:1.55;color:#9292a0;letter-spacing:.1px}
+.case-note::before{content:"";width:6px;height:6px;border-radius:50%;background:#9b7cff;flex:0 0 6px;margin-top:5px}
 @media(max-width:860px){.case-featured{grid-template-columns:1fr;gap:20px}}
 
 /* mobile: visible tabs, compact spacing — same look as desktop */
@@ -254,7 +256,7 @@ footer{border-top:1px solid var(--line);padding:38px 0 calc(56px + env(safe-area
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="cv/dev">
 <meta property="og:title" content="Портфолио — convulsivever">
-<meta property="og:description" content="Кейсы convulsivever: сайт мотосалона FANMOTORS, интерактивная демоверсия Emilio Coffee, парсер лидов Sonar Parser, почтовая платформа Sendora Software, боты и базы данных.">
+<meta property="og:description" content="Кейсы convulsivever: BOARD — собственная социальная платформа в эксплуатации, Sendora Software, Sonar Parser, FANMOTORS, Emilio Coffee и Action Cam+.">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:url" content="https://depressiveforever.github.io/portfolio/portfolio-ru.html">
 <meta property="og:image" content="https://depressiveforever.github.io/portfolio/assets/preview-v2.png">
@@ -264,7 +266,7 @@ footer{border-top:1px solid var(--line);padding:38px 0 calc(56px + env(safe-area
 <meta property="og:image:alt" content="cv/dev — превью портфолио разработчика: full-stack разработка, веб-дизайн, моддинг игр, кибербезопасность и системное администрирование">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Портфолио — convulsivever">
-<meta name="twitter:description" content="Кейсы convulsivever: сайт мотосалона FANMOTORS, интерактивная демоверсия Emilio Coffee, парсер лидов Sonar Parser, почтовая платформа Sendora Software, боты и базы данных.">
+<meta name="twitter:description" content="Кейсы convulsivever: BOARD — собственная социальная платформа в эксплуатации, Sendora Software, Sonar Parser, FANMOTORS, Emilio Coffee и Action Cam+.">
 <meta name="twitter:image" content="https://depressiveforever.github.io/portfolio/assets/preview-v2.png">
 <meta name="twitter:image:alt" content="cv/dev — превью портфолио разработчика: full-stack разработка, веб-дизайн, моддинг игр, кибербезопасность и системное администрирование">
 </head>
@@ -283,7 +285,7 @@ footer{border-top:1px solid var(--line);padding:38px 0 calc(56px + env(safe-area
 <section class="hero"><div class="wrap">
   <div class="kicker">Избранные кейсы · 2026</div>
   <h1>КЕЙСЫ<span class="grad">.</span><span class="cursor">&nbsp;</span></h1>
-  <p class="lead">Пять проектов — desktop-парсер на Rust, платформа для почтовой инфраструктуры в продакшене, коммерческий сайт дилерского центра, интерактивная демоверсия Emilio Coffee и аддон для Garry's Mod в Steam Workshop. Остальной стек и направления — на главной.</p>
+  <p class="lead">Шесть проектов — BOARD, собственная социальная платформа в эксплуатации; Sendora Software, платформа для почтовой инфраструктуры в продакшене; Sonar Parser, desktop-парсер лидов на Rust; FANMOTORS, коммерческий сайт дилерского центра; интерактивная демоверсия Emilio Coffee и аддон Action Cam+ для Garry's Mod в Steam Workshop. Остальной стек и направления — на главной.</p>
   <div class="buttons"><a class="btn primary" href="#cases">Смотреть кейс →</a><a class="btn" href="#contact">Написать</a></div>
 </div></section>
 
@@ -291,12 +293,58 @@ footer{border-top:1px solid var(--line);padding:38px 0 calc(56px + env(safe-area
   <div class="eyebrow">01 — Кейсы</div><h2>Кейсы.</h2>
   <div class="grid two">
 
-      <article class="card project case-featured reveal" id="fanmotors">
+      <article class="card project case-featured reveal" id="board" data-order-group="cases" data-order-key="board">
+        <a class="case-cover" href="https://board.convulsivever.workers.dev/" target="_blank" rel="noopener">
+          <img src="assets/cases/board/cover.webp" alt="Главная лента BOARD в тёмной теме — навигация, карточки публикаций и яркий постер" loading="lazy" width="1200" height="750">
+        </a>
+        <div>
+          <div class="number">01 / FULLSTACK · ВЕБ-ПРИЛОЖЕНИЕ · 2026</div>
+          <h3>BOARD — социальная платформа с анонимными обсуждениями</h3>
+          <p>Социальная платформа для открытых и анонимных обсуждений: адаптивный интерфейс на HTML, CSS и JavaScript и REST API на TypeScript поверх Cloudflare Workers с базой данных D1 и хранилищем медиафайлов R2. Треды, ответы и вложения; лайки, реакции и закладки; настраиваемые профили со стеной; подписки, друзья, уведомления и личные сообщения с вложениями; поиск по платформе и инструменты модерации. Русский и английский интерфейс, светлая и тёмная темы; обновления приходят через опрос API.</p>
+          <div class="tags"><span class="tag"><img class="ico tag-ico" src="assets/icons/typescript-3178c6.svg" alt="TypeScript" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>TypeScript</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/cloudflareworkers-f38020.svg" alt="Cloudflare Workers" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Cloudflare Workers</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/cloudflare-d1-f38020.svg" alt="Cloudflare D1" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Cloudflare D1</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/cloudflare-r2-f38020.svg" alt="Cloudflare R2" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Cloudflare R2</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/html5-e34f26.svg" alt="HTML" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>HTML</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/css-1572b6.svg" alt="CSS" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>CSS</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/javascript-f7df1e.svg" alt="JavaScript" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>JavaScript</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-plug.svg" alt="REST API" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>REST API</span></span></div>
+          <div class="status live"><span></span>Собственный продукт · В эксплуатации</div>
+          <div class="case-actions">
+            <a class="btn primary" href="https://board.convulsivever.workers.dev/" target="_blank" rel="noopener">Открыть платформу ↗</a>
+          </div>
+          <div class="case-stats">REST API на TypeScript&nbsp;· Workers + D1 + R2&nbsp;· RU/EN&nbsp;· светлая/тёмная темы</div>
+        </div>
+        <div class="case-gallery">
+          <figure class="case-shot"><img src="assets/cases/board/desktop-thread.webp" alt="Тред BOARD в тёмной теме — публикация, реакции и ответы в обсуждении" loading="lazy" width="960" height="600"><figcaption>Тред · обсуждение и реакции</figcaption></figure>
+          <figure class="case-shot"><img src="assets/cases/board/desktop-profile.webp" alt="Профиль BOARD @miraworks — авторская обложка с сиянием, аватар, био, статистика и записи на стене" loading="lazy" width="960" height="600"><figcaption>Профиль @miraworks · обложка, био и стена</figcaption></figure>
+          <figure class="case-shot"><img src="assets/cases/board/desktop-messages.webp" alt="Личные сообщения BOARD в тёмной теме — пять диалогов, вложение с изображением и отметки о прочтении" loading="lazy" width="960" height="600"><figcaption>Личные сообщения · вложение и отметки о прочтении</figcaption></figure>
+          <div class="case-mobile">
+            <figure class="case-shot"><img src="assets/cases/board/mobile-home.webp" alt="Главная лента BOARD на мобильном в тёмной теме — навигация, треды, авторы и реакции" loading="lazy" width="390" height="844"><figcaption>Мобильная версия · лента и реакции</figcaption></figure>
+            <figure class="case-shot"><img src="assets/cases/board/mobile-profile.webp" alt="Профиль BOARD @miraworks на мобильном — обложка с сиянием, аватар, статистика и био" loading="lazy" width="390" height="844"><figcaption>Мобильный профиль · обложка, био и статистика</figcaption></figure>
+          </div>
+          <div class="case-note">Демо-данные · на скриншотах — синтетические публикации, профили и иллюстрации из изолированной демо-копии BOARD.</div>
+        </div>
+      </article>
+      <article class="card project case-featured reveal" id="sendora" style="grid-template-columns:1fr" data-order-group="cases" data-order-key="sendora">
+        <div>
+          <div class="number">02 / ДЕСКТОП · RUST</div>
+          <h3>Sendora Software — почтовая платформа</h3>
+          <p>Платформа управления почтовой инфраструктурой и автоматизации рассылок в продакшене: собственные клиенты SMTP и IMAP, автоматическая настройка ящиков, сценарии рассылок. Переводится на Rust и Tauri.</p>
+          <div class="tags"><span class="tag"><img class="ico tag-ico" src="assets/icons/rust-dea584.svg" alt="Rust" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Rust</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-mail.svg" alt="SMTP" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>SMTP</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-inbox.svg" alt="IMAP" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>IMAP</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/n8n-ea4b71.svg" alt="Автоматизация" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Автоматизация</span></span></div>
+          <div class="status"><span></span>Закрытое коммерческое ПО · Проприетарный продукт</div>
+          <div class="case-stats">Почтовая инфраструктура · SMTP/IMAP · автоматизация процессов</div>
+        </div>
+      </article>
+      <article class="card project case-featured reveal" id="sonar" style="grid-template-columns:1fr" data-order-group="cases" data-order-key="sonar">
+        <div>
+          <div class="number">03 / ДЕСКТОП · RUST</div>
+          <h3>Sonar Parser — парсер лидов на Rust</h3>
+          <p>Десктопное приложение на Rust, Tauri 2 и React: асинхронный сбор лидов из 2ГИС, Яндекса и OpenStreetMap через официальные API, дедупликация и скоринг, локальное хранилище SQLite и экспорт выборок в XLSX.</p>
+          <div class="tags"><span class="tag"><img class="ico tag-ico" src="assets/icons/rust-dea584.svg" alt="Rust" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Rust</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/tauri-ffc131.svg" alt="Tauri 2" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Tauri 2</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/react-61dafb.svg" alt="React" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>React</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/sqlite-003b57.svg" alt="SQLite" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>SQLite</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-file-spreadsheet.svg" alt="XLSX" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>XLSX</span></span></div>
+          <div class="status"><span></span>Закрытое коммерческое ПО · Проприетарный продукт</div>
+          <div class="case-stats">2ГИС · Яндекс · OpenStreetMap · экспорт в XLSX</div>
+        </div>
+      </article>
+      <article class="card project case-featured reveal" id="fanmotors" data-order-group="cases" data-order-key="fanmotors">
         <a class="case-cover" href="https://fan-motors.ru/" target="_blank" rel="noopener">
           <img src="assets/cases/fanmotors/cover.webp" alt="Главная страница FANMOTORS — мотогонщик и заголовок о 160 моделях в семи категориях" loading="lazy" width="1200" height="750">
         </a>
         <div>
-          <div class="number">01 / ВЕБ · ДИЗАЙН · 2026</div>
+          <div class="number">04 / ВЕБ · ДИЗАЙН · 2026</div>
           <h3>FANMOTORS — коммерческий сайт мотосалона</h3>
           <p>Коммерческий сайт мотосалона в Томске, работающий в продакшене. Индивидуальный дизайн и витрина на 160 моделей в семи категориях: покупатели ищут технику, открывают подробные карточки с характеристиками и гайдом по видеоосмотру до отправки, а также пользуются подбором под райдера — четыре вопроса о росте, опыте, бюджете и категории превращаются в четыре рекомендации с объяснением. Модельный ряд, цены, описания и фото импортируются из официального Telegram-канала бренда, изображения автоматически конвертируются в WebP. Форма заявки передаёт обращения в Telegram-бот через PHP-эндпоинт. Статичный фронтенд на HTML/CSS/JS, nginx, оптимизированная загрузка и SEO-фундамент.</p>
           <div class="tags"><span class="tag"><img class="ico tag-ico" src="assets/icons/html5-e34f26.svg" alt="HTML" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>HTML</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/css-1572b6.svg" alt="CSS" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>CSS</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/javascript-f7df1e.svg" alt="JavaScript" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>JavaScript</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-monitor-smartphone.svg" alt="Адаптив" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Адаптив</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-palette.svg" alt="UI/UX" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>UI/UX</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/telegram-ffffff.svg" alt="Telegram Bot API" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Telegram Bot API</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-camera.svg" alt="WebP" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>WebP</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-search.svg" alt="SEO" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>SEO</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-gauge.svg" alt="Производительность" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Производительность</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/php-777bb4.svg" alt="PHP" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>PHP</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/nginx-009639.svg" alt="nginx" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>nginx</span></span></div>
@@ -317,12 +365,12 @@ footer{border-top:1px solid var(--line);padding:38px 0 calc(56px + env(safe-area
           </div>
         </div>
       </article>
-      <article class="card project case-featured reveal" id="emilio">
+      <article class="card project case-featured reveal" id="emilio" data-order-group="cases" data-order-key="emilio">
         <a class="case-cover" href="https://emilio-coffee-demo.convulsivever.workers.dev/" target="_blank" rel="noopener">
           <img src="assets/cases/emilio/cover.jpg" alt="Демоверсия Emilio Coffee — hero с логотипом, мраморной стеной и капучино" loading="lazy" width="1200" height="750">
         </a>
         <div>
-          <div class="number">02 / ВЕБ · UI/UX · 2026</div>
+          <div class="number">05 / ВЕБ · UI/UX · 2026</div>
           <h3>Emilio Coffee — интерактивная демоверсия сайта кофейни</h3>
           <p>Интерактивная демоверсия сайта кофейни: индивидуальный премиальный дизайн в тёплой итальянской палитре мрамора, адаптивная вёрстка, интерактивное меню из шести категорий, анимированная презентация авторских напитков, фотогалерея со свайп-жестами на мобильных и динамический статус работы кофейни по расписанию. Оптимизированные изображения WebP, локальные шрифты и лёгкий JavaScript без библиотек, развёртывание через Cloudflare Workers.</p>
           <div class="tags"><span class="tag"><img class="ico tag-ico" src="assets/icons/html5-e34f26.svg" alt="HTML" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>HTML</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/css-1572b6.svg" alt="CSS" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>CSS</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/javascript-f7df1e.svg" alt="JavaScript" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>JavaScript</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-monitor-smartphone.svg" alt="Адаптив" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Адаптив</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-palette.svg" alt="UI/UX" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>UI/UX</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-camera.svg" alt="WebP" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>WebP</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-gauge.svg" alt="Производительность" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Производительность</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/cloudflareworkers-f38020.svg" alt="Cloudflare Workers" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Cloudflare Workers</span></span></div>
@@ -342,30 +390,9 @@ footer{border-top:1px solid var(--line);padding:38px 0 calc(56px + env(safe-area
           </div>
         </div>
       </article>
-
-      <article class="card project case-featured reveal" id="sonar" style="grid-template-columns:1fr">
+      <article class="card project case-featured reveal" id="actioncam" style="grid-template-columns:1fr" data-order-group="cases" data-order-key="actioncam">
         <div>
-          <div class="number">03 / ДЕСКТОП · RUST</div>
-          <h3>Sonar Parser — парсер лидов на Rust</h3>
-          <p>Десктопное приложение на Rust, Tauri 2 и React: асинхронный сбор лидов из 2ГИС, Яндекса и OpenStreetMap через официальные API, дедупликация и скоринг, локальное хранилище SQLite и экспорт выборок в XLSX.</p>
-          <div class="tags"><span class="tag"><img class="ico tag-ico" src="assets/icons/rust-dea584.svg" alt="Rust" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Rust</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/tauri-ffc131.svg" alt="Tauri 2" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Tauri 2</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/react-61dafb.svg" alt="React" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>React</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/sqlite-003b57.svg" alt="SQLite" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>SQLite</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-file-spreadsheet.svg" alt="XLSX" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>XLSX</span></span></div>
-          <div class="status"><span></span>Закрытое коммерческое ПО · Проприетарный продукт</div>
-          <div class="case-stats">2ГИС · Яндекс · OpenStreetMap · экспорт в XLSX</div>
-        </div>
-      </article>
-      <article class="card project case-featured reveal" id="sendora" style="grid-template-columns:1fr">
-        <div>
-          <div class="number">04 / ДЕСКТОП · RUST</div>
-          <h3>Sendora Software — почтовая платформа</h3>
-          <p>Платформа управления почтовой инфраструктурой и автоматизации рассылок в продакшене: собственные клиенты SMTP и IMAP, автоматическая настройка ящиков, сценарии рассылок. Переводится на Rust и Tauri.</p>
-          <div class="tags"><span class="tag"><img class="ico tag-ico" src="assets/icons/rust-dea584.svg" alt="Rust" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Rust</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-mail.svg" alt="SMTP" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>SMTP</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-inbox.svg" alt="IMAP" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>IMAP</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/n8n-ea4b71.svg" alt="Автоматизация" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Автоматизация</span></span></div>
-          <div class="status"><span></span>Закрытое коммерческое ПО · Проприетарный продукт</div>
-          <div class="case-stats">Почтовая инфраструктура · SMTP/IMAP · автоматизация процессов</div>
-        </div>
-      </article>
-      <article class="card project case-featured reveal" id="actioncam" style="grid-template-columns:1fr">
-        <div>
-          <div class="number">05 / МОДДИНГ ИГР · LUA · STEAM WORKSHOP</div>
+          <div class="number">06 / МОДДИНГ ИГР · LUA · STEAM WORKSHOP</div>
           <h3>Action Cam+ — реалистичная нательная экшн-камера</h3>
           <p>Аддон для Garry's Mod — переработанная и расширенная версия Action Cam: нательная экшн-камера от первого и третьего лица, шесть пресетов, полная поддержка Physgun и Toolgun, плавная отдача при стрельбе, улучшенное сглаживание движения камеры, эффекты бега и дыхания, микро-толчки при получении урона и реакция на столкновения со стенами, переработанный интерфейс пресетов с возвратом к значениям по умолчанию и удалением, устранение зависаний при переключении пресетов и оптимизация производительности.</p>
           <div class="tags"><span class="tag"><img class="ico tag-ico" src="assets/icons/lua-9b7cff.svg" alt="Lua" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Lua</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-gamepad-2.svg" alt="Garry's Mod" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Garry's Mod</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/sourceengine-f79a10.svg" alt="Source Engine" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Source Engine</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/steam-ffffff.svg" alt="Steam Workshop" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Steam Workshop</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-blocks.svg" alt="Моддинг игр" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Моддинг игр</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-camera.svg" alt="Системы камеры" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Системы камеры</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-sparkles.svg" alt="Игровые эффекты" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Игровые эффекты</span></span><span class="tag"><img class="ico tag-ico" src="assets/icons/lucide-gauge.svg" alt="Оптимизация производительности" loading="lazy" width="18" height="18" onerror="this.style.display='none'"><span>Оптимизация производительности</span></span></div>
