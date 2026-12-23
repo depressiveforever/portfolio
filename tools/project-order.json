@@ -1,9 +1,19 @@
 {
   "pages": {
-    "en.html": ["projects", "capabilities"],
-    "ru.html": ["projects", "capabilities"],
-    "portfolio.html": ["cases"],
-    "portfolio-ru.html": ["cases"]
+    "en.html": [
+      "projects",
+      "capabilities"
+    ],
+    "ru.html": [
+      "projects",
+      "capabilities"
+    ],
+    "portfolio.html": [
+      "cases"
+    ],
+    "portfolio-ru.html": [
+      "cases"
+    ]
   },
   "groups": {
     "projects": [
@@ -11,7 +21,7 @@
       "sendora",
       "sonar",
       "fanmotors",
-      "emilio",
+      "mero",
       "actioncam",
       "bots",
       "api",
@@ -30,7 +40,7 @@
       "sendora",
       "sonar",
       "fanmotors",
-      "emilio",
+      "mero",
       "actioncam"
     ]
   }

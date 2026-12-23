@@ -146,7 +146,7 @@ The script is stdlib-only and deterministic: it preserves card markup, captions,
 
 - **About** — approach and positioning
 - **Stack** — grouped capability map: languages, web, backend, desktop, mobile, games, graphics, data, AI, infrastructure, systems, security
-- **Work** — BOARD (own full-stack social platform live at board.convulsivever.workers.dev), Sendora Software (mail-infrastructure platform in production, moving to Rust/Tauri — private commercial, closed source), Sonar Parser (Rust + Tauri 2 lead parser — private commercial, closed source), FANMOTORS (live dealership site, fan-motors.ru), Emilio Coffee (interactive coffee-house demo, emilio-coffee-demo.convulsivever.workers.dev), Action Cam+ (Garry's Mod addon, Steam Workshop), Discord bots & automation, API integrations, database design, security & ops
+- **Work** — BOARD (own full-stack social platform live at board.convulsivever.workers.dev), Sendora Software (mail-infrastructure platform in production, moving to Rust/Tauri — private commercial, closed source), Sonar Parser (Rust + Tauri 2 lead parser — private commercial, closed source), FANMOTORS (live dealership site, fan-motors.ru), MÉRO, a fictional coffee-shop concept (interactive demo, mero-coffee-demo.convulsivever.workers.dev), Action Cam+ (Garry's Mod addon, Steam Workshop), Discord bots & automation, API integrations, database design, security & ops
 - **Process** — discovery → architecture → development → security review → QA → deployment
 - **Contact** — GitHub, Reddit, X, Instagram, Discord, Telegram
 - **Donate** (`donate.html` / `donate-ru.html`) — voluntary USDT support: two networks (TRON TRC20, BNB Smart Chain BEP20), wallet address, inline QR code and copy button per wallet, plus a network/payment warning
